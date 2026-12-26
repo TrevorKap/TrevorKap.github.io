@@ -80,7 +80,17 @@ ninja.data = [
   {%- endif -%}
   {%- for collection in site.collections -%}
     {%- if collection.label != 'posts' -%}
-      {%- for item in collection.docs -%}
+      {%- assign docs = collection.docs -%}
+      {%- if collection.label == 'projects' -%}
+        {%- comment -%} Same order as the Projects page: by category, then importance {%- endcomment -%}
+        {%- assign projects_page = site.pages | where: "permalink", "/projects/" | first -%}
+        {%- assign docs = "" | split: "" -%}
+        {%- for category in projects_page.display_categories -%}
+          {%- assign in_category = collection.docs | where: "category", category | sort: "importance" -%}
+          {%- assign docs = docs | concat: in_category -%}
+        {%- endfor -%}
+      {%- endif -%}
+      {%- for item in docs -%}
         {
           {%- if item.inline -%}
             {%- assign title = item.content | newline_to_br | replace: "<br />", " " | replace: "<br/>", " " | strip_html | strip_newlines | escape | strip -%}
@@ -88,7 +98,7 @@ ninja.data = [
             {%- assign title = item.title | newline_to_br | replace: "<br />", " " | replace: "<br/>", " " | strip_html | strip_newlines | escape | strip -%}
           {%- endif -%}
           id: "{{ collection.label }}-{{ title | slugify }}",
-          title: '{{ title | escape | emojify | truncatewords: 13 }}',
+          title: '{{ title | emojify | truncatewords: 13 }}',
           description: "{{ item.description | strip_html | strip_newlines | escape | strip }}",
           section: "{{ collection.label | capitalize }}",
           {%- unless item.inline -%}
