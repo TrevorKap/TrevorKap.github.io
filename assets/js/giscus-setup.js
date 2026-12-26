@@ -18,7 +18,7 @@ function determineGiscusTheme() {
 
   let giscusAttributes = {
     src: "https://giscus.app/client.js",
-    "data-repo": "TrevorKap/Portfolio-Page",
+    "data-repo": "TrevorKap/TrevorKap.github.io",
     "data-repo-id": "",
     "data-category": "Comments",
     "data-category-id": "",
