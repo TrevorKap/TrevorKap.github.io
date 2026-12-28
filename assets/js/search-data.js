@@ -30,6 +30,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
+        },{id: "nav-selected-media-press",
+          title: "Selected Media & Press",
+          description: "Articles, features and posts about my work.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/press/";
+          },
         },{id: "projects-litter-risk-dashboard",
           title: 'Litter Risk Dashboard',
           description: "A machine learning dashboard predicting and visualizing litter risk hotspots",
