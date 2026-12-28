@@ -20,6 +20,15 @@ My county-by-county map of America's cultural regions, which places 3,220 counti
 - **[Where does the Midwest end?](https://www.linkedin.com/posts/trevor-kapuvari_maps-cartography-gis-activity-7540038322161872896-R81T)**<br>
   My original post on LinkedIn, December 2026. More than 2,000 reactions and 150 comments debating the boundaries.
 
+## 30 Day Map Challenge
+
+Two maps I shared on LinkedIn during the November 2026 challenge.
+
+- **[POV: You Are a Fish](https://trevorkap.github.io/30DayMapChallenge2026/22-PROJECTIONS-you-are-a-fish/)**<br>
+  A world map cut along the coastlines instead of across the water, so the oceans read as one connected body.
+- **[The Smellscape of Queens](https://trevorkap.github.io/30DayMapChallenge2026/19-SMELL-queens-smellscape/)**<br>
+  You can't download smell, so I modeled it: five odors, from fresh bread to jet exhaust, carried across the borough by the summer wind.
+
 ## Industry
 
 - **[National Grid Modernizes Pipeline Safety Data with Ecopia AI](https://www.ecopiatech.com/resources/case-study/national-grid-modernizes-pipeline-safety-data-with-ecopia-ai)**<br>
