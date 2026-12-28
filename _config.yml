@@ -9,7 +9,7 @@ last_name: Kapuvari
 contact_note: >
   Email is the best way to reach me.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Data Scientist at National Grid, building spatial risk classification models and GIS-driven data infrastructure for utility-scale operations.
+  Geospatial data scientist and cartographer specializing in spatial risk models, machine learning, and GIS data pipelines.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
