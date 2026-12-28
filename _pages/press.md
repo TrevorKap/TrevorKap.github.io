@@ -26,8 +26,8 @@ Two maps I shared on LinkedIn during the November 2026 challenge.
 
 - **[POV: You Are a Fish](https://trevorkap.github.io/30DayMapChallenge2026/22-PROJECTIONS-you-are-a-fish/)**<br>
   A world map cut along the coastlines instead of across the water, so the oceans read as one connected body.
-- **[The Smellscape of Queens](/assets/img/portfolio/QueensSmellscape.jpg)**<br>
-  You can't download smell, so I modeled it: five odors, from fresh bread to jet exhaust, carried across the borough by the summer wind. Basemap © Mapbox, © OpenStreetMap.
+- **[The Smellscape of Queens](https://trevorkap.github.io/30DayMapChallenge2026/19-SMELL-queens-smellscape/)**<br>
+  You can't download smell, so I modeled it: five odors, from fresh bread to jet exhaust, carried across the borough by the summer wind. Also [as an image](/assets/img/portfolio/QueensSmellscape.jpg) (basemap © Mapbox, © OpenStreetMap).
 
 ## Industry
 
