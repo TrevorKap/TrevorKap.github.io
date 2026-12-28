@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Selected Media & Press
+title: Featured Coverage
 permalink: /press/
 description: Articles, features and posts about my work.
 nav: true
