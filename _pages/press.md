@@ -32,7 +32,7 @@ My county-by-county map of America's cultural regions, which places 3,220 counti
 - **[Where does the Midwest end?](https://www.linkedin.com/posts/trevor-kapuvari_maps-cartography-gis-activity-7540038322161872896-R81T)**<br>
   My original post on LinkedIn, December 2026. More than 2,000 reactions and 150 comments debating the boundaries.
 
-## 30 Day Map Challenge
+## Cartography
 
 Two maps I shared on LinkedIn during the November 2026 challenge.
 
