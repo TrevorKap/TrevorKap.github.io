@@ -7,6 +7,18 @@ nav: true
 nav_order: 6
 ---
 
+## Industry & Research
+
+- **[National Grid Modernizes Pipeline Safety Data with Ecopia AI](https://www.ecopiatech.com/resources/case-study/national-grid-modernizes-pipeline-safety-data-with-ecopia-ai)**<br>
+  Ecopia AI case study, September 2026. Quotes me on correcting building data along the gas pipeline network, work I led with Dean Pacilli.
+- **[Data-Driven Interdiction of Urban Marine Pollution](https://www.design.upenn.edu/yes2024/data-driven-interdiction-urban-marine-pollution)**<br>
+  Weitzman School of Design Year End Show, 2024. Our team practicum for Ocean Conservancy, using machine learning to help choose sites for zero-waste pilots.
+
+## University of Pennsylvania
+
+- **[Graduate profile](https://www.design.upenn.edu/yes2024/trevor-kapuvari)**<br>
+  Weitzman School of Design Year End Show, 2024.
+
 ## The 37 Americas map
 
 My county-by-county map of America's cultural regions, which places 3,220 counties into 37 regions, and the pieces other people have made from it.
@@ -28,18 +40,6 @@ Two maps I shared on LinkedIn during the November 2026 challenge.
   A world map cut along the coastlines instead of across the water, so the oceans read as one connected body.
 - **[The Smellscape of Queens](https://trevorkap.github.io/30DayMapChallenge2026/19-SMELL-queens-smellscape/)**<br>
   You can't download smell, so I modeled it: five odors, from fresh bread to jet exhaust, carried across the borough by the summer wind. Also [as an image](/assets/img/portfolio/QueensSmellscape.jpg) (basemap © Mapbox, © OpenStreetMap).
-
-## Industry
-
-- **[National Grid Modernizes Pipeline Safety Data with Ecopia AI](https://www.ecopiatech.com/resources/case-study/national-grid-modernizes-pipeline-safety-data-with-ecopia-ai)**<br>
-  Ecopia AI case study, September 2026. Quotes me on correcting building data along the gas pipeline network, work I led with Dean Pacilli.
-
-## University of Pennsylvania
-
-- **[Data-Driven Interdiction of Urban Marine Pollution](https://www.design.upenn.edu/yes2024/data-driven-interdiction-urban-marine-pollution)**<br>
-  Weitzman School of Design Year End Show, 2024. Our team practicum for Ocean Conservancy, using machine learning to help choose sites for zero-waste pilots.
-- **[Graduate profile](https://www.design.upenn.edu/yes2024/trevor-kapuvari)**<br>
-  Weitzman School of Design Year End Show, 2024.
 
 ## Local news
 
