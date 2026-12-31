@@ -15,7 +15,7 @@
       institution: University of Pennsylvania, Weitzman School of Design
       description:
         - "GPA: 3.83 / 4.00"
-        - "Relevant coursework: Remote Sensing, Cloud Computing, Data Mining & Statistics, Public Policy Analytics, Python"
+        - "Relevant coursework: Remote Sensing, Cloud Computing, Data Mining & Statistics, Public Policy Analytics, Real Estate Development, Python"
     - title: B.A. in Environmental Design, Policy, and Planning
       institution: Stony Brook University
       description:
@@ -29,14 +29,17 @@
       institution: National Grid, Melville, NY
       year: Nov 2025 - Present
       description:
+        - Standardized ETL and feature engineering of spatial data pipelines for risk assessment modeling, improving accuracy by 10%.
+        - Developed and maintained 5 analytical applications in Python and R to standardize causal inference and automated model evaluation.
+        - Automated digitization of 60 handwritten documents with AI and Python-based anomaly detection, reducing translation time by 50%.
         - Spearheaded development of a spatial risk classification model, incorporating 30 variables into a bi-annual infrastructure assessment.
         - Optimized data architectures by consolidating 3 siloed databases into a unified system, improving data accessibility, integration, and use.
-        - Adapted GIS tools, scripts, and workflows based on ad-hoc needs for 4 engineering teams, improving operational scalability.
+        - Partnered with 4 teams to turn ad-hoc requests into repeatable tools, replacing one-off scripts with maintained workflows.
     - title: Spatial Data Scientist
       institution: Con Edison, Brooklyn, NY
       year: Jun 2025 - Nov 2025
       description:
-        - Led an AI initiative to integrate large language models into GIS for automated data quality review, decreasing manual output by 30%.
+        - Led an AI initiative to integrate large language models into GIS for automated data quality review, decreasing manual output by 40%.
         - Coordinated with 3 stakeholder teams to develop technical infrastructure, secure approval, and source high-quality training data.
         - Designed and executed a full machine learning pipeline, including data preparation, feature engineering, and model evaluation.
     - title: Geographic Information System Specialist
@@ -45,14 +48,21 @@
       description:
         - Supported design, implementation, and integration of 6 electric information systems into enterprise geospatial technology.
         - Implemented data validation protocols and quality control measures for data integrity during migration processes.
-        - Led efforts to modify and adapt GIS tools to meet organizational needs in energy resource management, mapping, and data analysis.
+        - Outlined modifications of GIS tools to meet organizational needs in energy resource management, mapping, and data analysis.
     - title: Data Analyst
       institution: U.S. Department of the Interior - Geological Survey, Coram, NY
       year: May 2023 - May 2024
       description:
-        - Transformed raw data into comprehensive reports detailing water quality metrics, incorporated into environmental impact statements.
+        - Converted unorganized data into agency-wide databases used for route planning, logistics, and machine learning models.
+        - Transformed data into comprehensive dashboards detailing water quality metrics and driving environmental impact decisions.
         - Implemented efficient data processing workflows using Model Builder and ArcPy, leading to a 15% increase in overall efficiency.
         - Analyzed groundwater and surface water data to create interactive visualizations, highlighting geological and hydrological trends.
+    - title: GIS Analyst
+      institution: Cornell Cooperative Extension of Suffolk County, Riverhead, NY
+      year: Jun 2022 - Aug 2022
+      description:
+        - Standardized 10 ecological datasets from 3 separate platforms into a single geodatabase with consistent structure.
+        - Applied cluster analysis to 200,000 spatial records to identify patterns in marine life, translated into operational strategy.
     - title: Transportation Planning Intern
       institution: Suffolk County Department of Economic Development, Hauppauge, NY
       year: Jun 2022 - Aug 2022
@@ -65,27 +75,37 @@
   contents:
     - title: Programming Languages
       items:
-        - "Python (Scikit-learn, Keras, TensorFlow, pandas, geopandas, NumPy)"
-        - "R (tidyverse)"
+        - "Python (pandas, GeoPandas, NumPy, scikit-learn, XGBoost, Keras, TensorFlow)"
+        - "R (tidyverse, sf, tidycensus, spdep)"
         - SQL, HTML, CSS
-    - title: Software
+    - title: Statistics & Machine Learning
       items:
-        - ArcGIS Pro / Online, CARTO, CPLEX, Google Earth Engine
-        - ChatGPT, Jupyter, Microsoft Office Suite
-        - Power BI, Tableau
-    - title: Database Management
+        - "Regression & classification: OLS, logistic, Poisson, random forest, XGBoost, SVM"
+        - Time-series forecasting
+        - "Clustering & dimensionality reduction: k-means, PCA"
+        - "Deep learning: convolutional neural networks for imagery"
+        - A/B testing, hypothesis testing & causal inference
+        - "Model evaluation: cross-validation, ROC/AUC, bias & fairness audits"
+        - LLM / GenAI integration, NLP & sentiment analysis
+    - title: Geospatial & Location Analytics
       items:
-        - PostgreSQL, pgAdmin
-        - Google Cloud Platform (BigQuery, Cloud Functions, Cloud Workflows)
-    - title: Cloud & DevOps Tools
+        - "Location strategy: site selection, location-allocation & coverage optimization"
+        - "Spatial statistics: Moran's I, spatial lag & error models, geographically weighted regression"
+        - Geocoding & street network analysis
+        - Remote sensing & satellite image classification
+    - title: Data Engineering & Cloud
       items:
-        - Git, GitHub
-        - Docker, Kubernetes, MLflow
-    - title: Analytical Methods
+        - ETL pipelines, feature engineering, data validation & QA/QC
+        - PostgreSQL / PostGIS, pgAdmin
+        - "Google Cloud Platform (BigQuery, Cloud Functions, Cloud Workflows)"
+        - "APIs & web scraping (Selenium, Beautiful Soup)"
+        - Git, GitHub, Docker, Kubernetes, MLflow
+    - title: Software & Visualization
       items:
-        - A/B Testing & Hypothesis Testing
-        - LLM / GenAI Integration
-        - Statistical Modeling & Probability
+        - ArcGIS Pro / Enterprise / Online, CARTO, Mapbox, Google Earth Engine
+        - Power BI, Tableau, Altair, hvPlot, Folium
+        - Jupyter, CPLEX, Microsoft Office Suite
+        - Claude Code, ChatGPT
 
 - title: Project Experience
   type: time_table
@@ -95,7 +115,7 @@
       year: Jan 2024 - May 2024
       description:
         - Developed a customized machine learning algorithm to analyze data for 12 clients, leading to identification of optimal site locations.
-        - Implemented predictive modelling approaches to determine resource allocation and capital distribution for conservation efforts.
+        - Implemented predictive modeling approaches to determine resource allocation and capital distribution for conservation efforts.
         - Provided data-driven recommendations to stakeholders, utilizing visualization techniques to present findings and solutions.
     - title: Identifying Neighborhood Amenities via Web Scraping and APIs
       institution: Wharton-Weitzman Future of Cities Conference 2024
