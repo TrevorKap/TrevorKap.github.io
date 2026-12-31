@@ -25,7 +25,7 @@ ninja.data = [{
           },
         },{id: "nav-resume",
           title: "Resume",
-          description: "Download the PDF for the full resume, or browse the sections below.",
+          description: "Browse the sections below.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -148,13 +148,6 @@ ninja.data = [{
           section: "Projects",handler: () => {
               window.location.href = "/projects/recidivism-algorithm-memo/";
             },},{
-        id: 'social-cv',
-        title: 'CV',
-        section: 'Socials',
-        handler: () => {
-          window.open("/%7B%22value%22=%3E%22/assets/pdf/Resume_Kapuvari.pdf%22,%20%22logo%22=%3E%22fa-solid%20fa-file-lines%22%7D", "_blank");
-        },
-      },{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
